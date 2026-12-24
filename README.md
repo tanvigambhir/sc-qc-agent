@@ -126,6 +126,11 @@ From reading the runs in `results/matched/failures.md`:
 - **Verification collapse (Qwen).** Under verification, looped without
   confirming any finding, dropping real bugs.
 
+## RL-style environment
+
+The same task is also available as a gymnasium environment with rewards, step-by-step
+traces and policy comparisons. See [ENVIRONMENT.md](ENVIRONMENT.md).
+
 ## Limitations
 
 - Patient/sample/batch structure and sex-gene expression are simulated on a

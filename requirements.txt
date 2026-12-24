@@ -7,3 +7,4 @@ tabulate
 anthropic>=0.40
 requests
 pytest
+gymnasium>=1.0
